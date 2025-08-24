@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppHD", "ConsoleAppHD\ConsoleAppHD.csproj", "{4DD82C49-9A30-4F0F-B5F3-059D9BCC7FCE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{879E10D9-4AA0-438F-AA43-F1E40FE53B3B} = {879E10D9-4AA0-438F-AA43-F1E40FE53B3B}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utils", "Utils\Utils.csproj", "{BA412931-D5A9-417E-8AC1-26A1A6D8E590}"
+EndProject
+Project("{930C7802-8A8C-48F9-8165-68863BCCD9DD}") = "ConsoleAppInstaller", "ConsoleAppInstaller\ConsoleAppInstaller.wixproj", "{D7841869-9B3B-4486-8B90-DC4666B0E644}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculatorHD", "CalculatorHD\CalculatorHD.csproj", "{879E10D9-4AA0-438F-AA43-F1E40FE53B3B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DD82C49-9A30-4F0F-B5F3-059D9BCC7FCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DD82C49-9A30-4F0F-B5F3-059D9BCC7FCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DD82C49-9A30-4F0F-B5F3-059D9BCC7FCE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{4DD82C49-9A30-4F0F-B5F3-059D9BCC7FCE}.Debug|x86.Build.0 = Debug|Any CPU
+		{4DD82C49-9A30-4F0F-B5F3-059D9BCC7FCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DD82C49-9A30-4F0F-B5F3-059D9BCC7FCE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DD82C49-9A30-4F0F-B5F3-059D9BCC7FCE}.Release|x86.ActiveCfg = Release|Any CPU
+		{4DD82C49-9A30-4F0F-B5F3-059D9BCC7FCE}.Release|x86.Build.0 = Release|Any CPU
+		{BA412931-D5A9-417E-8AC1-26A1A6D8E590}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA412931-D5A9-417E-8AC1-26A1A6D8E590}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA412931-D5A9-417E-8AC1-26A1A6D8E590}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BA412931-D5A9-417E-8AC1-26A1A6D8E590}.Debug|x86.Build.0 = Debug|Any CPU
+		{BA412931-D5A9-417E-8AC1-26A1A6D8E590}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA412931-D5A9-417E-8AC1-26A1A6D8E590}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA412931-D5A9-417E-8AC1-26A1A6D8E590}.Release|x86.ActiveCfg = Release|Any CPU
+		{BA412931-D5A9-417E-8AC1-26A1A6D8E590}.Release|x86.Build.0 = Release|Any CPU
+		{D7841869-9B3B-4486-8B90-DC4666B0E644}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{D7841869-9B3B-4486-8B90-DC4666B0E644}.Debug|Any CPU.Build.0 = Debug|x86
+		{D7841869-9B3B-4486-8B90-DC4666B0E644}.Debug|x86.ActiveCfg = Debug|x86
+		{D7841869-9B3B-4486-8B90-DC4666B0E644}.Debug|x86.Build.0 = Debug|x86
+		{D7841869-9B3B-4486-8B90-DC4666B0E644}.Release|Any CPU.ActiveCfg = Release|x86
+		{D7841869-9B3B-4486-8B90-DC4666B0E644}.Release|Any CPU.Build.0 = Release|x86
+		{D7841869-9B3B-4486-8B90-DC4666B0E644}.Release|x86.ActiveCfg = Release|x86
+		{D7841869-9B3B-4486-8B90-DC4666B0E644}.Release|x86.Build.0 = Release|x86
+		{879E10D9-4AA0-438F-AA43-F1E40FE53B3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{879E10D9-4AA0-438F-AA43-F1E40FE53B3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{879E10D9-4AA0-438F-AA43-F1E40FE53B3B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{879E10D9-4AA0-438F-AA43-F1E40FE53B3B}.Debug|x86.Build.0 = Debug|Any CPU
+		{879E10D9-4AA0-438F-AA43-F1E40FE53B3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{879E10D9-4AA0-438F-AA43-F1E40FE53B3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{879E10D9-4AA0-438F-AA43-F1E40FE53B3B}.Release|x86.ActiveCfg = Release|Any CPU
+		{879E10D9-4AA0-438F-AA43-F1E40FE53B3B}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {62165462-0D36-44DC-A6D2-3C5526D93457}
+	EndGlobalSection
+EndGlobal

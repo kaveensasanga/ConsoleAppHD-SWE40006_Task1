@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+	<Product Id="*"
+			 Name="ConsoleAppHD"
+			 Language="1033"
+			 Version="1.0.0.1"
+			 Manufacturer="kaveen"
+			 UpgradeCode="D0876821-1FFB-44F5-8311-07C7EC5C5C40">
+
+		<Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine" />
+		<MediaTemplate EmbedCab="yes" />
+		<MajorUpgrade DowngradeErrorMessage="A newer version of calculator is already installed." />
+
+		<Feature Id="MainFeature" Title="ConsoleAppHD" Level="1">
+			<ComponentGroupRef Id="AppComponents"/>
+		</Feature>
+	</Product>
+
+	<!-- Install locations: Program Files + Start Menu -->
+	<Fragment>
+		<Directory Id="TARGETDIR" Name="SourceDir">
+			<Directory Id="ProgramFilesFolder">
+				<Directory Id="INSTALLFOLDER" Name="ConsoleAppHD" />
+			</Directory>
+
+			<!-- Start Menu: a program group for our app -->
+			<Directory Id="ProgramMenuFolder">
+				<Directory Id="ApplicationProgramsFolder" Name="ConsoleAppHD" />
+			</Directory>
+		</Directory>
+	</Fragment>
+
+	<!-- Files and shortcut -->
+	<Fragment>
+		<ComponentGroup Id="AppComponents" Directory="INSTALLFOLDER">
+
+			<!-- Console EXE -->
+			<Component Id="ConsoleAppExe" Guid="0D72523F-F7EE-4029-B710-55D1F980116C">
+				<File Id="ConsoleAppHDExe"
+					  KeyPath="yes"
+					  Source="$(var.ConsoleAppHD.TargetPath)" />
+			</Component>
+
+			<!-- Calculator EXE -->
+			<Component Id="CalculatorExe" Guid="F3021A46-5746-4600-BA24-9DEC00B582EB">
+				<File Id="CalculatorHDExe"
+					  KeyPath="yes"
+					  Source="$(var.CalculatorHD.TargetPath)" />
+			</Component>
+
+			<!-- Utils DLL -->
+			<Component Id="UtilsDll" Guid="9D0A4985-C631-4F51-A423-BDBF38C50668">
+				<File Id="UtilsDllFile"
+					  Source="$(var.Utils.TargetPath)" />
+			</Component>
+
+			<!-- Start Menu shortcut to Calculator -->
+			<Component Id="CalcShortcut" Guid="5C3346E0-ACBE-426B-9DE0-D7F043323C62">
+				<Shortcut Id="CalcStartShortcut"
+						  Name="CalculatorHD"
+						  Directory="ApplicationProgramsFolder"
+						  Target="[INSTALLFOLDER]CalculatorHD.exe"
+						  WorkingDirectory="INSTALLFOLDER" />
+				<!-- Remove the program group when uninstalling -->
+				<RemoveFolder Id="RemoveCalcShortcuts"
+							  Directory="ApplicationProgramsFolder"
+							  On="uninstall" />
+				<!-- A KeyPath so Windows Installer can manage this component -->
+				<RegistryValue Root="HKCU"
+							   Key="Software\ConsoleAppHD"
+							   Name="CalcShortcut"
+							   Type="integer"
+							   Value="1"
+							   KeyPath="yes" />
+			</Component>
+
+		</ComponentGroup>
+	</Fragment>
+
+</Wix>
